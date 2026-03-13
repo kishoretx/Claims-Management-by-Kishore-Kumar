@@ -1,0 +1,8 @@
+com\example\claims\ClaimsApplication.class
+com\example\claims\repository\ClaimRepository.class
+com\example\claims\controller\ClaimController.class
+com\example\claims\model\AuditLog.class
+com\example\claims\model\Claim.class
+com\example\claims\model\ClaimStatus.class
+com\example\claims\repository\AuditRepository.class
+com\example\claims\service\ClaimService.class
