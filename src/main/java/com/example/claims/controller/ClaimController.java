@@ -31,6 +31,15 @@ public class ClaimController {
  }
 
  /**
+  * Retrieves all claims.
+  * @return list of claims
+  */
+ @GetMapping
+ public List<Claim> getAllClaims() {
+  return service.getAllClaims();
+ }
+
+ /**
   * Retrieves all claims for a specific customer.
   * @param customerId the customer ID
   * @return list of claims

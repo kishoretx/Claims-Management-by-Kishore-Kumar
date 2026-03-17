@@ -33,6 +33,14 @@ public class ClaimService {
  }
 
  /**
+  * Retrieves all claims.
+  * @return list of claims
+  */
+ public List<Claim> getAllClaims() {
+  return claimRepo.findAll();
+ }
+
+ /**
   * Retrieves all claims for a given customer.
   * @param customerId the customer ID
   * @return list of claims
